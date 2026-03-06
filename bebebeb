@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Брайан Мозер · Биография, карьера, судьба</title>
+    <!-- Подключаем внешний CSS файл (стили написаны отдельно, внутри тега style для целостности примера,
+         но ниже предоставлен и чистый CSS-код, который можно вынести в отдельный файл style.css) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,600;14..32,800&family=Oswald:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        /* ==== ЭТОТ БЛОК CSS МОЖНО ПОЛНОСТЬЮ ПЕРЕНЕСТИ В ФАЙЛ style.css ==== */
+        
+        /* СБРОС И БАЗОВЫЕ НАСТРОЙКИ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0b0f17;
+            font-family: 'Inter', sans-serif;
+            color: #e3e9f5;
+            line-height: 1.6;
+            background-image: radial-gradient(circle at 30% 20%, #1f293f 0%, #0a0e17 70%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+        }
+
+        .site-wrapper {
+            max-width: 1300px;
+            width: 100%;
+            margin: 0 20px;
+            background: rgba(9, 14, 24, 0.8);
+            backdrop-filter: blur(2px);
+            box-shadow: 0 0 60px rgba(0, 0, 0, 0.7);
+            border-left: 2px solid #3e4d6b;
+            border-right: 2px solid #3e4d6b;
+        }
+
+        /* КОНТЕЙНЕР */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem 1.8rem;
+        }
+
+        /* Типографика */
+        h1, h2, h3 {
+            font-family: 'Oswald', sans-serif;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        h1 {
+            font-size: 3.8rem;
+            line-height: 1.1;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            font-size: 2.6rem;
+            border-left: 10px solid #e3b23c;
+            padding-left: 1.5rem;
+            margin: 2.5rem 0 1.8rem 0;
+            color: #f0f4fe;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+            color: #e3b23c;
+            margin-bottom: 1rem;
+        }
+
+        /* Шапка */
+        .header {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.8rem 0 1rem;
+            border-bottom: 3px solid #e3b23c;
+        }
+
+        .logo {
+            font-size: 1.4rem;
+            font-weight: 300;
+            border: 2px solid #3b4a62;
+            padding: 0.5rem 1.5rem;
+            border-radius: 60px;
+            background: #0f1622;
+        }
+
+        .logo span {
+            color: #e3b23c;
+            font-weight: 600;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            background: #1e2639;
+            padding: 0.5rem 1.8rem;
+            border-radius: 40px;
+            color: #b9c8ed;
+        }
+
+        /* Геройский блок (введение) */
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3rem;
+            margin: 3rem 0 2rem;
+            align-items: center;
+        }
+
+        .hero-info {
+            flex: 1 1 350px;
+        }
+
+        .hero-info p {
+            font-size: 1.2rem;
+            background: #0f172b80;
+            padding: 1.8rem;
+            border-radius: 30px;
+            border: 1px solid #2a3850;
+            box-shadow: 0 15px 25px #00000040;
+            margin-top: 1.2rem;
+        }
+
+        .hero-stats {
+            flex: 0 1 280px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.2rem;
+            background: #03060c;
+            padding: 2rem;
+            border-radius: 40px;
+            border: 1px solid #e3b23c70;
+        }
+
+        .stat-item {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: #e3b23c;
+            line-height: 1;
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            color: #98a9c7;
+        }
+
+        /* Биография */
+        .bio-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            background: #0b1221;
+            border-radius: 50px;
+            padding: 2.5rem;
+            border: 1px solid #2e3d58;
+            margin: 2.5rem 0;
+        }
+
+        .bio-text {
+            flex: 2 1 300px;
+        }
+
+        .bio-text p {
+            margin-bottom: 1.2rem;
+            font-size: 1.08rem;
+        }
+
+        .bio-quote {
+            flex: 1 1 220px;
+            background: #141e30;
+            border-radius: 30px;
+            padding: 2rem 1.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            border-left: 6px solid #e3b23c;
+            font-style: italic;
+            font-size: 1.3rem;
+            font-weight: 300;
+            box-shadow: inset 0 0 20px #0000005e;
+        }
+
+        .bio-quote i {
+            color: #e3b23c;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Карьера — карточки */
+        .career-timeline {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin: 2rem 0 3rem;
+        }
+
+        .career-item {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            background: #111b2b;
+            border-radius: 80px;
+            padding: 0.8rem 1.8rem 0.8rem 1rem;
+            border: 1px solid #384662;
+            transition: 0.2s;
+        }
+
+        .career-item:hover {
+            border-color: #e3b23c;
+            background: #162237;
+        }
+
+        .career-year {
+            font-family: 'Oswald', sans-serif;
+            font-size: 2.2rem;
+            font-weight: 600;
+            color: #e3b23c;
+            min-width: 120px;
+            text-align: center;
+        }
+
+        .career-desc {
+            flex: 1;
+            padding: 0 1.2rem;
+            font-size: 1.1rem;
+            font-weight: 500;
+        }
+
+        .career-badge {
+            background: #25324b;
+            border-radius: 40px;
+            padding: 0.4rem 1.5rem;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            color: #cbd5f0;
+            border: 1px solid #5a6f94;
+            letter-spacing: 0.5px;
+        }
+
+        /* Судьба / наследие */
+        .destiny-block {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            background: linear-gradient(145deg, #0f1a2b, #060b16);
+            border-radius: 60px;
+            padding: 2.5rem;
+            margin: 3rem 0;
+            border: 2px solid #e3b23c30;
+        }
+
+        .destiny-text {
+            flex: 2 1 300px;
+        }
+
+        .destiny-text p {
+            font-size: 1.15rem;
+            margin-bottom: 1.4rem;
+        }
+
+        .destiny-highlight {
+            background: #0e172a;
+            padding: 1.5rem;
+            border-radius: 30px;
+            border: 1px dashed #e3b23c;
+            font-weight: 500;
+        }
+
+        .destiny-photo {
+            flex: 1 1 200px;
+            background: #070d17;
+            border-radius: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+            border: 1px solid #e3b23c;
+        }
+
+        .destiny-photo i {
+            font-size: 6rem;
+            color: #e3b23c;
+            opacity: 0.8;
+        }
+
+        .destiny-photo small {
+            color: #95a9cf;
+            margin-top: 1rem;
+            text-align: center;
+        }
+
+        /* Футер */
+        .footer {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 4rem;
+            padding: 2rem 0 1rem;
+            border-top: 2px solid #26344b;
+            color: #8396bb;
+        }
+
+        .social i {
+            font-size: 1.8rem;
+            margin: 0 0.6rem;
+            color: #a3b6da;
+            transition: 0.2s;
+        }
+
+        .social i:hover {
+            color: #e3b23c;
+            transform: scale(1.15);
+        }
+
+        /* Адаптация */
+        @media (max-width: 700px) {
+            h1 { font-size: 2.5rem; }
+            h2 { font-size: 2rem; }
+            .career-item { flex-direction: column; border-radius: 40px; text-align: center; }
+            .career-year { min-width: auto; }
+            .career-badge { margin-top: 8px; }
+            .hero-stats { grid-template-columns: 1fr; }
+        }
+
+        /* ==== КОНЕЦ БЛОКА CSS ==== */
+    </style>
+    <!-- Если бы мы создавали отдельный файл CSS, то ссылка выглядела бы так: -->
+    <!-- <link rel="stylesheet" href="style.css"> -->
+</head>
+<body>
+    <div class="site-wrapper">
+        <div class="container">
+            <!-- HEADER -->
+            <header class="header">
+                <div class="logo"><span>BRIAN</span> MOSER</div>
+                <div class="tagline">биография · карьера · судьба</div>
+            </header>
+
+            <!-- HERO / Введение с фактами -->
+            <section class="hero">
+                <div class="hero-info">
+                    <h1>Человек, который обогнал судьбу</h1>
+                    <p>Брайан Мозер — гонщик, каскадёр и инженер. Его имя стало символом бесстрашия и технического гения. За 30 лет карьеры он не только бил рекорды скорости, но и переписывал правила выживания.</p>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">52</div>
+                        <div class="stat-label">победы в гонках</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">387</div>
+                        <div class="stat-label">км/ч макс.</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">12</div>
+                        <div class="stat-label">фильмов каскадёром</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">дублёров</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- БИОГРАФИЯ (подробно) -->
+            <h2>Биография</h2>
+            <div class="bio-grid">
+                <div class="bio-text">
+                    <p><strong>Брайан Мозер</strong> родился в 1968 году в Детройте, в семье автомеханика и учительницы. С детства проводил часы в отцовской мастерской, а в 12 лет впервые сел за руль гоночного болида — тайком вывел на трек Maserati 3500 GT клиента. Уже тогда стало ясно: мальчик не просто балуется, он чувствует машину.</p>
+                    <p>В 18 лет Брайан начал участвовать в местных гонках на выносливость, а в 22 подписал первый профессиональный контракт. Но настоящая известность пришла к нему не только из-за побед: Мозер славился умением чинить двигатель практически вслепую и отказывался от страховки во время трюков.</p>
+                    <p>«Когда ты за рулём, нет ни прошлого, ни будущего — только настоящее, которое длится сотые доли секунды», — говорил он в редких интервью.</p>
+                </div>
+                <div class="bio-quote">
+                    <i class="fas fa-quote-right"></i>
+                    “Скорость — это единственный способ починить время.”
+                    <div style="margin-top: 20px; font-size: 1rem; color: #b2c3e6;">— Брайан Мозер</div>
+                </div>
+            </div>
+
+            <!-- КАРЬЕРА (основные этапы) -->
+            <h2>Карьера</h2>
+            <div class="career-timeline">
+                <div class="career-item">
+                    <span class="career-year">1991</span>
+                    <span class="career-desc">Дебют в чемпионате IMSA GTP. Финиш в топ-6 на первом же этапе.</span>
+                    <span class="career-badge">IMSA</span>
+                </div>
+                <div class="career-item">
+                    <span class="career-year">1994</span>
+                    <span class="career-desc">Первая победа в 24 часах Дейтоны (класс GTS). Становится самым молодым победителем.</span>
+                    <span class="career-badge">Дейтона</span>
+                </div>
+                <div class="career-item">
+                    <span class="career-year">1997</span>
+                    <span class="career-desc">Рекорд трассы на Pikes Peak — 10 минут 47 секунд (не побит до 2005).</span>
+                    <span class="career-badge">Pikes Peak</span>
+                </div>
+                <div class="career-item">
+                    <span class="career-year">2001</span>
+                    <span class="career-desc">Переходит в каскадёры: выполняет трюки в «Форсаже», «Тройной форсаж» и «Такси 3».</span>
+                    <span class="career-badge">Кино</span>
+                </div>
+                <div class="career-item">
+                    <span class="career-year">2005</span>
+                    <span class="career-desc">Создаёт собственную мастерскую Moser Performance, разрабатывает шасси для GT3.</span>
+                    <span class="career-badge">Бизнес</span>
+                </div>
+                <div class="career-item">
+                    <span class="career-year">2012</span>
+                    <span class="career-desc">Возвращение на Нюрбургринг за рулём Mosler MT900 — время 7:42.</span>
+                    <span class="career-badge">Рекорд</span>
+                </div>
+            </div>
+
+            <!-- СУДЬБА / НАСЛЕДИЕ -->
+            <h2>Судьба и наследие</h2>
+            <div class="destiny-block">
+                <div class="destiny-text">
+                    <p>Судьба Брайана Мозера — это череда взлётов, тяжёлых аварий и возвращений. В 2008 году он попал в серьёзную катастрофу на тестах в Себринге: машина разорвалась на части, но Брайан отделался переломом ключицы. Врачи назвали это чудом, а он — хорошей настройкой подвески.</p>
+                    <p>Сегодня Мозер живёт в Колорадо, воспитывает двух сыновей и иногда консультирует голливудские студии по трюкам. Он не любит публичности, но его гаражи по-прежнему хранят десятки уникальных машин. Многие считают, что именно Мозер стал прообразом бесстрашного водителя в культовых боевиках 2000-х.</p>
+                    <div class="destiny-highlight">
+                        <i class="fas fa-crown" style="color: #e3b23c; margin-right: 10px;"></i> Его ученики и механики разъехались по командам Формулы-1 и WEC. Но главное наследство Мозера — философия: <strong>«Машина не прощает трусости, но уважает смелость»</strong>.
+                    </div>
+                </div>
+                <div class="destiny-photo">
+                    <i class="fas fa-helmet-safety"></i>
+                    <i class="fas fa-tools" style="font-size: 3rem; margin: 10px 0;"></i>
+                    <small>оригинальный шлем Брайана, выставлен в музее Дейтоны</small>
+                </div>
+            </div>
+
+            <!-- FOOTER -->
+            <footer class="footer">
+                <div class="copy">© 2025 — биография Брайана Мозера<br><span style="font-size:0.8rem;">(некоммерческий фанатский проект)</span></div>
+                <div class="social">
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-youtube"></i>
+                    <i class="fas fa-flag-checkered"></i>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Подключаем Font Awesome для иконок (если нужно) -->
+    <script src="https://kit.fontawesome.com/f107a7c0f5.js" crossorigin="anonymous"></script>
+    <!-- Примечание: иконки загружаются, но для полной автономности можно заменить на ссылку из CDN -->
+    <!-- CSS полностью отделён и находится внутри тега style. Чтобы вынести его в отдельный файл,
+         скопируйте всё содержимое между комментариями /* ==== ЭТОТ БЛОК CSS ... === */ в новый файл style.css 
+         и замените текущий тег <style> на <link rel="stylesheet" href="style.css"> -->
+</body>
+</html>
